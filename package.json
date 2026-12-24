@@ -1,0 +1,17 @@
+{
+  "name": "bkash-fee-calculator",
+  "version": "1.0.0",
+  "description": "Estimate bKash cash-out and send-money fees with configurable rates.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "bkash",
+    "bangladesh",
+    "fees",
+    "javascript"
+  ],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
